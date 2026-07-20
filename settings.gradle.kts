@@ -24,6 +24,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "PawPay"
 include(":app")
+include(":core:database")
 include(":core:designsystem")
 include(":core:model")
 include(":core:network")
