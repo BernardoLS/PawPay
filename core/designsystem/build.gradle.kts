@@ -5,11 +5,7 @@ plugins {
 
 android {
     namespace = "com.bernardols.designsystem"
-    compileSdk {
-        version = release(37) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 35
     buildFeatures {
         compose = true
     }
