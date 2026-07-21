@@ -4,11 +4,7 @@ plugins {
 
 android {
     namespace = "com.bernardols.dashboard"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 35
 
     defaultConfig {
         minSdk = 29
