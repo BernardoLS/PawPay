@@ -20,6 +20,7 @@ private val LightColorScheme = lightColorScheme(
 fun PawPayTheme(content: @Composable () -> Unit) {
     MaterialTheme(
         colorScheme = LightColorScheme,
+        typography = PawTypography,
         content = content
     )
 }

@@ -2,11 +2,12 @@ plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.serialization) // Adicione o plugin de serialização
     alias(libs.plugins.ksp)
+    alias(libs.plugins.hilt)
 }
 
 android {
     namespace = "com.bernardols.network"
-    compileSdk = 35
+    compileSdk = 37
 
     defaultConfig {
         minSdk = 29
