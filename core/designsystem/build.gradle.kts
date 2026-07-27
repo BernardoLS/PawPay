@@ -5,12 +5,9 @@ plugins {
 
 android {
     namespace = "com.bernardols.designsystem"
-    compileSdk = 35
+    compileSdk = 37
     buildFeatures {
         compose = true
-    }
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.8"
     }
     defaultConfig {
         minSdk = 29
