@@ -1,4 +1,4 @@
-package com.BernardoLS.pawpay.ui.theme
+package com.bernardols.pawpay.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

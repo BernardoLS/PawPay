@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.BernardoLS.pawpay"
+    namespace = "com.bernardols.pawpay"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.BernardoLS.pawpay"
+        applicationId = "com.bernardols.pawpay"
         minSdk = 29
         targetSdk = 37
         versionCode = 1
@@ -42,6 +42,7 @@ dependencies {
     implementation(project(":core:database"))
     implementation(project(":core:model"))
     implementation(project(":feature:auth"))
+    implementation(project(":feature:home"))
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.activity.compose)
