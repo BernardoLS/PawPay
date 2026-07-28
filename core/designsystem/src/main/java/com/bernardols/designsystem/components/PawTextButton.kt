@@ -8,12 +8,12 @@ import com.bernardols.designsystem.theme.ButtonTextDimens
 
 @Composable
 fun PawTextButton(
-    modifier: Modifier,
+    modifier: Modifier? = Modifier,
     onClick: ()-> Unit,
     text: String
 ) {
     TextButton(
-        modifier= modifier,
+        modifier= modifier ?: Modifier,
         onClick = onClick,
     ) {
         Text(

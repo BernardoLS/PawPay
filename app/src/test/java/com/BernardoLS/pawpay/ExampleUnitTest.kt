@@ -1,4 +1,4 @@
-package com.BernardoLS.pawpay
+package com.bernardols.pawpay
 
 import org.junit.Test
 

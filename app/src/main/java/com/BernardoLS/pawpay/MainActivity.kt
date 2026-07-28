@@ -1,4 +1,4 @@
-package com.BernardoLS.pawpay
+package com.bernardols.pawpay
 
 import android.os.Bundle
 import android.widget.Toast
@@ -9,10 +9,12 @@ import androidx.fragment.app.FragmentActivity
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.BernardoLS.pawpay.ui.theme.PawPayTheme
+import com.bernardols.pawpay.ui.theme.PawPayTheme
 import com.bernardols.auth.BiometricAuthManager
 import com.bernardols.auth.LoginScreen
 import com.bernardols.auth.LoginViewModel
+import com.bernardols.home.view.screens.HomeScreen
+import com.bernardols.home.view.screens.HomeViewModel
 import dagger.hilt.android.AndroidEntryPoint
 import javax.inject.Inject
 
@@ -23,6 +25,7 @@ class MainActivity : FragmentActivity() {
     lateinit var biometricAuthManager: BiometricAuthManager
 
     private val loginViewModel: LoginViewModel by viewModels()
+    private val homeViewModel: HomeViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -50,6 +53,16 @@ class MainActivity : FragmentActivity() {
                                         Toast.makeText(this@MainActivity, error, Toast.LENGTH_SHORT).show()
                                     }
                                 )
+                            }
+                        )
+                    }
+                    composable("home_screen") {
+                        HomeScreen(
+                            viewModel = homeViewModel,
+                            onLogoutClick = {
+                                navController.navigate("login_screen") {
+                                    popUpTo("home_screen") { inclusive = true }
+                                }
                             }
                         )
                     }

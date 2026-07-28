@@ -1,4 +1,4 @@
-package com.BernardoLS.pawpay
+package com.bernardols.pawpay
 import android.app.Application
 import dagger.hilt.android.HiltAndroidApp
 
